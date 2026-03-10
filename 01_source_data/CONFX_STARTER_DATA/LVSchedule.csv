@@ -1,0 +1,101 @@
+session_id,speaker_id,room_id,session_name,session_date,start_time,end_time,last_modified_date
+0,49,3,Data Engineering Automation,2024-03-29,09:53:08,10:53:08,2024-03-06 11:23:35
+1,44,2,Modern Data Warehousing Techniques,2024-04-01,16:30:30,17:30:30,2024-03-12 03:10:34
+2,58,3,Data Science Workflows,2024-03-30,11:53:33,12:53:33,2024-03-09 21:59:51
+3,37,3,Data Science and Machine Learning with Fabric,2024-03-29,11:02:12,12:02:12,2024-03-24 08:21:18
+4,19,2,Fabric for AI and Data Science,2024-04-01,11:43:49,12:43:49,2024-03-02 11:21:41
+5,65,2,Fabric for Real-Time Data Processing,2024-03-30,11:39:51,12:39:51,2024-03-22 05:53:50
+6,33,4,Modern Data Warehousing Techniques,2024-04-01,13:23:06,14:23:06,2024-03-05 21:00:37
+7,48,2,Optimizing Lakehouse Performance,2024-04-01,09:10:43,10:10:43,2024-03-14 08:13:01
+8,30,1,Real-Time Data Processing,2024-03-30,16:10:23,17:10:23,2024-03-15 20:54:51
+9,5,1,T-SQL for Data Engineers,2024-04-01,12:43:05,13:43:05,2024-03-26 23:33:11
+10,54,4,Data Warehouse Modernization,2024-03-29,14:45:48,15:45:48,2024-03-13 16:22:07
+11,49,3,Fabric for Large-Scale Analytics,2024-04-01,13:26:52,14:26:52,2024-03-22 20:02:40
+12,7,2,Modern Data Warehousing Techniques,2024-04-01,16:06:42,17:06:42,2024-03-25 09:46:15
+13,2,4,Data Analytics with Spark,2024-03-29,15:50:47,16:50:47,2024-03-12 16:44:09
+14,46,4,Real-Time Analytics with Microsoft Fabric,2024-03-29,16:49:03,17:49:03,2024-03-10 23:15:05
+15,66,2,Data Engineering Automation,2024-03-30,13:04:11,14:04:11,2024-03-09 16:35:38
+16,68,2,Modern Data Warehousing Techniques,2024-03-29,12:32:13,13:32:13,2024-03-07 02:04:28
+17,34,2,Optimizing Lakehouse Performance,2024-04-01,10:31:48,11:31:48,2024-03-17 19:36:11
+18,12,3,Modern Data Warehousing Techniques,2024-03-29,15:56:12,16:56:12,2024-03-22 07:21:00
+19,10,2,Advanced Data Engineering,2024-03-29,09:51:21,10:51:21,2024-03-16 08:31:53
+20,64,2,Building Pipelines in Spark,2024-03-30,10:42:09,11:42:09,2024-03-20 03:37:31
+21,29,3,Fabric for Large-Scale Analytics,2024-04-01,10:10:07,11:10:07,2024-03-06 12:43:27
+22,24,2,Data Warehouse Modernization,2024-03-29,14:11:22,15:11:22,2024-03-20 23:31:35
+23,7,3,Data Warehouse Modernization,2024-03-29,11:32:01,12:32:01,2024-03-21 05:22:14
+24,57,1,Data Science Workflows,2024-04-01,11:04:50,12:04:50,2024-03-02 10:12:42
+25,65,4,T-SQL Advanced Concepts,2024-03-30,16:15:41,17:15:41,2024-03-06 00:28:52
+26,64,3,Optimizing Lakehouse Performance,2024-04-01,12:18:13,13:18:13,2024-03-14 14:09:40
+27,49,2,Data Science Workflows,2024-03-30,15:41:30,16:41:30,2024-03-18 12:59:20
+28,14,4,Real-Time Analytics Solutions,2024-03-30,10:26:13,11:26:13,2024-03-13 09:49:48
+29,31,1,Optimizing Lakehouse Performance,2024-03-30,11:13:04,12:13:04,2024-03-26 09:57:58
+30,62,2,Data Engineering Automation,2024-04-01,14:01:39,15:01:39,2024-03-08 16:10:13
+31,43,2,Data Science and Machine Learning with Fabric,2024-03-29,15:35:13,16:35:13,2024-03-18 05:28:52
+32,29,2,Real-Time Analytics Solutions,2024-03-29,16:52:20,17:52:20,2024-03-19 01:59:51
+33,67,2,Introduction to Microsoft Fabric,2024-03-30,14:09:53,15:09:53,2024-03-19 15:30:11
+34,67,4,Building Pipelines in Spark,2024-04-01,14:17:14,15:17:14,2024-03-26 09:38:12
+35,12,1,Real-Time Analytics with Microsoft Fabric,2024-04-01,13:36:39,14:36:39,2024-03-07 01:02:44
+36,25,4,T-SQL Advanced Concepts,2024-03-29,09:48:10,10:48:10,2024-03-17 04:54:55
+37,6,2,Real-Time Data Processing,2024-03-30,09:07:18,10:07:18,2024-03-24 07:33:06
+38,37,3,Real-Time Analytics with Microsoft Fabric,2024-03-30,10:33:10,11:33:10,2024-03-08 00:19:34
+39,32,4,Building a Lakehouse Architecture,2024-03-30,09:02:57,10:02:57,2024-03-23 11:49:34
+40,18,1,Data Science Workflows,2024-04-01,09:11:14,10:11:14,2024-03-11 02:28:04
+41,36,1,Fabric for Real-Time Data Processing,2024-04-01,09:04:13,10:04:13,2024-03-02 10:03:10
+42,41,3,Building Pipelines in Spark,2024-04-01,12:30:28,13:30:28,2024-03-22 03:50:26
+43,28,2,Advanced Spark Techniques,2024-03-30,09:50:34,10:50:34,2024-03-04 14:58:32
+44,57,4,Real-Time Analytics with Microsoft Fabric,2024-04-01,14:37:33,15:37:33,2024-03-10 10:34:05
+45,7,3,Introduction to Microsoft Fabric,2024-03-29,11:28:26,12:28:26,2024-03-12 03:07:19
+46,15,4,Optimizing Lakehouse Performance,2024-04-01,14:44:17,15:44:17,2024-03-20 20:53:56
+47,7,4,Introduction to Microsoft Fabric,2024-04-01,09:58:05,10:58:05,2024-03-19 03:49:32
+48,69,4,Data Warehouse Modernization,2024-03-29,14:06:18,15:06:18,2024-03-25 04:27:43
+49,14,3,Real-Time Data Processing,2024-03-30,13:48:13,14:48:13,2024-03-14 12:42:58
+50,48,2,Advanced Spark Techniques,2024-04-01,09:42:21,10:42:21,2024-03-13 12:41:03
+51,20,1,Building Pipelines in Spark,2024-03-30,12:57:37,13:57:37,2024-03-08 14:12:41
+52,21,2,Optimizing Lakehouse Performance,2024-03-30,10:24:54,11:24:54,2024-03-18 10:00:58
+53,36,1,Data Engineering Automation,2024-03-29,10:52:27,11:52:27,2024-03-17 21:20:58
+54,62,2,Real-Time Analytics with Microsoft Fabric,2024-03-29,10:30:35,11:30:35,2024-03-20 22:06:30
+55,49,1,Real-Time Analytics with Microsoft Fabric,2024-03-30,12:53:24,13:53:24,2024-03-19 09:21:12
+56,4,4,Data Analytics with Spark,2024-03-29,11:51:49,12:51:49,2024-03-09 16:17:05
+57,5,3,Data Warehouse Modernization,2024-04-01,12:05:16,13:05:16,2024-03-18 00:33:48
+58,1,1,Optimizing Lakehouse Performance,2024-03-29,13:49:17,14:49:17,2024-03-11 14:03:37
+59,39,3,Building Pipelines in Spark,2024-04-01,15:44:53,16:44:53,2024-03-22 13:52:50
+60,14,4,Fabric for AI and Data Science,2024-03-30,12:02:40,13:02:40,2024-03-07 10:00:22
+61,23,3,Optimizing Lakehouse Performance,2024-03-30,16:42:16,17:42:16,2024-03-03 10:19:40
+62,21,1,T-SQL Advanced Concepts,2024-03-29,09:38:12,10:38:12,2024-03-08 08:23:13
+63,30,3,Data Analytics with Spark,2024-03-29,13:53:53,14:53:53,2024-03-11 01:21:29
+64,24,1,Data Analytics with Spark,2024-04-01,11:01:10,12:01:10,2024-03-24 21:53:23
+65,36,4,Data Science Workflows,2024-03-29,14:40:06,15:40:06,2024-03-16 23:08:24
+66,37,4,Fabric for Real-Time Data Processing,2024-03-30,09:54:23,10:54:23,2024-03-13 01:50:28
+67,35,4,Building a Lakehouse Architecture,2024-04-01,09:44:30,10:44:30,2024-03-14 13:15:22
+68,2,1,Optimizing Lakehouse Performance,2024-04-01,12:54:57,13:54:57,2024-03-05 19:01:48
+69,15,3,Modern Data Warehousing Techniques,2024-04-01,15:38:06,16:38:06,2024-03-14 16:33:17
+70,61,3,Advanced Spark Techniques,2024-03-30,12:16:15,13:16:15,2024-03-07 10:52:53
+71,21,1,Building a Lakehouse Architecture,2024-03-29,11:01:18,12:01:18,2024-03-02 07:59:27
+72,24,2,T-SQL Advanced Concepts,2024-03-30,13:38:21,14:38:21,2024-03-10 18:36:44
+73,27,4,Real-Time Analytics with Microsoft Fabric,2024-03-29,12:33:02,13:33:02,2024-03-04 04:38:29
+74,47,4,Fabric for Large-Scale Analytics,2024-04-01,14:41:14,15:41:14,2024-03-20 14:19:45
+75,3,2,Advanced Spark Techniques,2024-03-30,09:38:14,10:38:14,2024-03-01 22:06:16
+76,51,3,Fabric for AI and Data Science,2024-03-30,13:53:31,14:53:31,2024-03-26 03:57:15
+77,10,1,Introduction to Microsoft Fabric,2024-04-01,16:03:58,17:03:58,2024-03-09 08:12:45
+78,14,4,Optimizing Lakehouse Performance,2024-04-01,10:17:39,11:17:39,2024-03-09 05:55:37
+79,8,4,Optimizing Lakehouse Performance,2024-03-29,12:10:27,13:10:27,2024-03-24 10:12:47
+80,46,1,Introduction to Microsoft Fabric,2024-04-01,14:20:37,15:20:37,2024-03-13 17:07:08
+81,13,1,Data Analytics with Spark,2024-03-29,10:59:28,11:59:28,2024-03-15 04:46:34
+82,20,4,Real-Time Analytics Solutions,2024-04-01,10:19:36,11:19:36,2024-03-19 18:45:19
+83,30,2,Fabric for Large-Scale Analytics,2024-03-29,14:36:13,15:36:13,2024-03-19 21:40:04
+84,56,1,Real-Time Data Processing,2024-04-01,09:24:01,10:24:01,2024-03-13 14:44:06
+85,13,1,Real-Time Analytics with Microsoft Fabric,2024-03-30,10:01:09,11:01:09,2024-03-13 08:52:03
+86,62,4,Optimizing Lakehouse Performance,2024-04-01,10:35:23,11:35:23,2024-03-11 16:33:40
+87,33,2,Data Engineering Automation,2024-03-29,11:47:29,12:47:29,2024-03-25 20:34:51
+88,31,2,Real-Time Data Processing,2024-04-01,10:18:16,11:18:16,2024-03-06 05:41:20
+89,31,4,Modern Data Warehousing Techniques,2024-03-29,09:44:48,10:44:48,2024-03-16 13:54:09
+90,7,2,Real-Time Analytics with Microsoft Fabric,2024-03-29,10:57:36,11:57:36,2024-03-05 12:51:41
+91,49,3,Data Analytics with Spark,2024-03-30,10:26:27,11:26:27,2024-03-06 23:40:26
+92,50,1,T-SQL for Data Engineers,2024-04-01,15:19:40,16:19:40,2024-03-19 02:55:31
+93,48,4,Optimizing Lakehouse Performance,2024-03-30,11:09:23,12:09:23,2024-03-01 09:19:44
+94,22,4,Fabric for AI and Data Science,2024-03-29,11:23:32,12:23:32,2024-03-26 23:41:37
+95,68,1,Data Science Workflows,2024-03-30,09:45:51,10:45:51,2024-03-17 14:01:32
+96,63,1,T-SQL Advanced Concepts,2024-03-30,09:32:23,10:32:23,2024-03-16 12:05:02
+97,53,4,Data Warehouse Modernization,2024-03-29,16:14:16,17:14:16,2024-03-08 22:18:56
+98,40,1,Building Pipelines in Spark,2024-04-01,10:33:50,11:33:50,2024-03-15 05:30:31
+99,49,1,Data Science Workflows,2024-03-30,12:57:08,13:57:08,2024-03-13 04:01:05

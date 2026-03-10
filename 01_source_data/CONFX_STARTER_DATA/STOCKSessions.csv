@@ -1,0 +1,76 @@
+session_id,session_name,speaker_id,stage_name,session_length,session_start_time,session_date,updated_timestamp
+1,Real-Time Analytics with Microsoft Fabric,44,Sydsteg,30,11:00:00,2024-09-20,2024-08-04 17:44:59
+2,Advanced T-SQL Techniques,150,Storstegen,90,13:00:00,2024-09-18,2024-08-18 02:54:05
+3,Data Engineering Best Practices,25,Sydsteg,90,11:00:00,2024-09-19,2024-08-07 04:02:40
+4,Data Science in Fabric,44,Ostklinga,60,11:00:00,2024-09-18,2024-08-20 13:27:32
+5,Introduction to Lakehouse Architecture,9,Storstegen,30,15:00:00,2024-09-19,2024-08-24 03:30:29
+6,Data Analytics with Microsoft Fabric,132,Sydsteg,30,16:00:00,2024-09-19,2024-07-17 17:56:00
+7,Data Analytics with Microsoft Fabric,26,Nordstage,30,11:00:00,2024-09-18,2024-07-21 08:12:02
+8,Introduction to Lakehouse Architecture,111,Nordstage,30,12:00:00,2024-09-19,2024-07-22 20:09:16
+9,Data Engineering Best Practices,21,Nordstage,60,14:00:00,2024-09-19,2024-08-21 00:21:57
+10,Advanced T-SQL Techniques,97,Nordstage,30,9:00:00,2024-09-20,2024-08-07 00:22:40
+11,Data Analytics with Microsoft Fabric,84,Ostklinga,90,16:00:00,2024-09-18,2024-07-20 00:57:19
+12,Real-Time Analytics with Microsoft Fabric,97,Nordstage,30,11:00:00,2024-09-18,2024-08-27 03:10:56
+13,Introduction to Lakehouse Architecture,60,Sydsteg,60,14:00:00,2024-09-20,2024-08-03 15:54:08
+14,Real-Time Analytics with Microsoft Fabric,26,Storstegen,60,11:00:00,2024-09-18,2024-07-30 09:33:21
+15,Building a Data Warehouse,39,Nordstage,60,15:00:00,2024-09-20,2024-07-08 10:32:06
+16,Building a Data Warehouse,100,Storstegen,90,11:00:00,2024-09-19,2024-07-26 13:40:34
+17,Data Analytics with Microsoft Fabric,40,Storstegen,30,13:00:00,2024-09-20,2024-07-24 17:46:20
+18,Real-Time Analytics with Microsoft Fabric,25,Ostklinga,60,11:00:00,2024-09-19,2024-08-12 07:40:40
+19,Building a Data Warehouse,53,Ostklinga,60,15:00:00,2024-09-18,2024-07-25 05:17:17
+20,Data Science in Fabric,9,Storstegen,60,13:00:00,2024-09-20,2024-07-10 02:41:47
+21,Data Science in Fabric,68,Nordstage,30,14:00:00,2024-09-19,2024-08-24 04:48:45
+22,Data Analytics with Microsoft Fabric,84,Ostklinga,90,14:00:00,2024-09-20,2024-08-23 02:54:11
+23,Building a Data Warehouse,9,Storstegen,60,13:00:00,2024-09-18,2024-08-02 16:43:32
+24,Advanced T-SQL Techniques,76,Sydsteg,90,11:00:00,2024-09-20,2024-07-18 11:59:55
+25,Building a Data Warehouse,7,Nordstage,90,14:00:00,2024-09-20,2024-08-21 08:02:11
+26,Real-Time Analytics with Microsoft Fabric,102,Ostklinga,90,16:00:00,2024-09-20,2024-07-03 22:41:51
+27,Spark Streaming in Microsoft Fabric,87,Sydsteg,30,16:00:00,2024-09-20,2024-08-09 04:03:32
+28,Advanced T-SQL Techniques,39,Ostklinga,60,9:00:00,2024-09-18,2024-08-13 18:13:44
+29,Introduction to Lakehouse Architecture,39,Sydsteg,30,16:00:00,2024-09-19,2024-08-01 11:50:13
+30,Spark Streaming in Microsoft Fabric,21,Ostklinga,90,12:00:00,2024-09-19,2024-07-31 14:56:42
+31,Advanced T-SQL Techniques,115,Sydsteg,90,11:00:00,2024-09-18,2024-09-13 06:38:51
+32,Data Science in Fabric,100,Nordstage,30,10:00:00,2024-09-18,2024-09-13 06:55:30
+33,Introduction to Lakehouse Architecture,33,Sydsteg,60,11:00:00,2024-09-19,2024-09-18 06:04:56
+34,Introduction to Lakehouse Architecture,25,Nordstage,30,11:00:00,2024-09-20,2024-09-01 21:19:09
+35,Advanced T-SQL Techniques,83,Storstegen,30,12:00:00,2024-09-18,2024-09-14 03:31:40
+36,Building a Data Warehouse,40,Storstegen,30,9:00:00,2024-09-20,2024-07-14 22:16:16
+37,Data Engineering Best Practices,45,Nordstage,30,11:00:00,2024-09-18,2024-09-16 22:19:08
+38,Building a Data Warehouse,39,Storstegen,30,16:00:00,2024-09-18,2024-08-24 16:15:53
+39,Data Engineering Best Practices,77,Nordstage,90,12:00:00,2024-09-19,2024-09-13 04:45:30
+40,Real-Time Analytics with Microsoft Fabric,68,Storstegen,30,15:00:00,2024-09-18,2024-08-22 03:23:08
+41,Real-Time Analytics with Microsoft Fabric,60,Storstegen,90,13:00:00,2024-09-19,2024-08-31 14:32:19
+42,Data Analytics with Microsoft Fabric,95,Ostklinga,90,9:00:00,2024-09-20,2024-09-02 20:46:05
+43,Data Science in Fabric,117,Sydsteg,30,15:00:00,2024-09-18,2024-07-11 08:34:41
+44,Advanced T-SQL Techniques,19,Storstegen,30,13:00:00,2024-09-19,2024-08-22 06:47:33
+45,Spark Streaming in Microsoft Fabric,83,Sydsteg,90,10:00:00,2024-09-19,2024-08-17 18:33:35
+46,Real-Time Analytics with Microsoft Fabric,113,Sydsteg,90,10:00:00,2024-09-19,2024-09-12 03:54:39
+47,Data Science in Fabric,111,Ostklinga,90,16:00:00,2024-09-20,2024-08-05 22:12:30
+48,Data Engineering Best Practices,95,Nordstage,90,10:00:00,2024-09-19,2024-08-22 01:39:58
+49,Real-Time Analytics with Microsoft Fabric,45,Nordstage,60,13:00:00,2024-09-18,2024-08-21 14:31:31
+50,Spark Streaming in Microsoft Fabric,60,Storstegen,90,11:00:00,2024-09-18,2024-07-05 22:29:13
+51,Data Science in Fabric,60,Sydsteg,90,13:00:00,2024-09-18,2024-08-03 10:06:46
+52,Data Engineering Best Practices,102,Ostklinga,90,15:00:00,2024-09-19,2024-08-26 16:40:30
+53,Introduction to Lakehouse Architecture,15,Sydsteg,90,15:00:00,2024-09-18,2024-07-21 12:37:25
+54,Advanced T-SQL Techniques,115,Ostklinga,30,12:00:00,2024-09-19,2024-07-28 06:00:36
+55,Building a Data Warehouse,76,Storstegen,60,13:00:00,2024-09-20,2024-08-12 16:00:51
+56,Data Science in Fabric,112,Ostklinga,60,12:00:00,2024-09-18,2024-07-26 22:45:48
+57,Data Analytics with Microsoft Fabric,112,Sydsteg,60,12:00:00,2024-09-19,2024-09-18 08:05:28
+58,Advanced T-SQL Techniques,15,Ostklinga,30,11:00:00,2024-09-19,2024-08-06 03:30:07
+59,Spark Streaming in Microsoft Fabric,84,Ostklinga,30,15:00:00,2024-09-20,2024-08-05 17:40:04
+60,Advanced T-SQL Techniques,128,Nordstage,30,13:00:00,2024-09-19,2024-07-25 16:23:03
+61,Real-Time Analytics with Microsoft Fabric,39,Ostklinga,30,13:00:00,2024-09-20,2024-09-02 04:57:28
+62,Introduction to Lakehouse Architecture,21,Ostklinga,60,16:00:00,2024-09-18,2024-09-13 07:30:02
+63,Data Analytics with Microsoft Fabric,114,Sydsteg,30,10:00:00,2024-09-19,2024-09-06 21:28:05
+64,Introduction to Lakehouse Architecture,112,Storstegen,90,14:00:00,2024-09-20,2024-09-09 01:25:03
+65,Building a Data Warehouse,78,Nordstage,30,13:00:00,2024-09-20,2024-09-14 21:52:18
+66,Data Engineering Best Practices,132,Storstegen,90,9:00:00,2024-09-18,2024-09-12 18:29:39
+67,Real-Time Analytics with Microsoft Fabric,90,Nordstage,60,16:00:00,2024-09-19,2024-07-03 05:50:19
+68,Advanced T-SQL Techniques,87,Nordstage,60,13:00:00,2024-09-20,2024-08-15 03:35:12
+69,Data Science in Fabric,113,Ostklinga,30,9:00:00,2024-09-19,2024-09-01 17:24:38
+70,Spark Streaming in Microsoft Fabric,89,Ostklinga,30,14:00:00,2024-09-20,2024-09-03 01:14:41
+71,Spark Streaming in Microsoft Fabric,15,Storstegen,60,10:00:00,2024-09-18,2024-08-19 00:00:38
+72,Spark Streaming in Microsoft Fabric,60,Ostklinga,30,13:00:00,2024-09-18,2024-07-26 20:25:22
+73,Data Analytics with Microsoft Fabric,100,Storstegen,90,9:00:00,2024-09-20,2024-09-10 04:35:56
+74,Data Science in Fabric,76,Ostklinga,60,13:00:00,2024-09-18,2024-07-18 17:10:26
+75,Spark Streaming in Microsoft Fabric,25,Nordstage,60,11:00:00,2024-09-18,2024-09-04 04:14:14

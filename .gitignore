@@ -1,0 +1,27 @@
+# VS Code
+.vscode/
+.history/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Fabric / Spark / Temp
+**/.ipynb_checkpoints/
+**/.sparkStaging/
+**/.fabric/
+**/.cache/
+**/.tmp/
+**/.vfsmeta/
+**/.stubs/
+**/.work-folder-info/
+
+# Python / Node (if any)
+__pycache__/
+.env/
+node_modules/
+
+# SQL backups
+*.bak
+*.tmp
+*.cache

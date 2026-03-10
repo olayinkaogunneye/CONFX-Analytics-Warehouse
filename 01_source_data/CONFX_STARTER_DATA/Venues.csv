@@ -1,0 +1,7 @@
+venue_id,location,cost_to_hire,total_capacity,deal_agreed
+1,LAS VEGAS,100000,3000,True
+2,NEW YORK,192581,2836,False
+3,LOS ANGELES,211366,4011,False
+4,MIAMI,173498,2250,False
+5,STOCKHOLM,140000,2000,True
+6,GOTHENBURG,70000,1000,False
