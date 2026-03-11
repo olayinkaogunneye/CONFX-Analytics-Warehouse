@@ -86,6 +86,8 @@ To support these themes, the warehouse uses a **star schema** with:
 | venue_name | Name |
 | venue_city | City |
 | venue_country | Country |
+| total_capacity | Capacity|
+| deal_agreed | true/false
 
 ---
 
@@ -188,6 +190,8 @@ erDiagram
         string venue_name
         string venue_city
         string venue_country
+        int total_capacity
+        bool deal_agreed
     }
 
     DimSpeaker {
