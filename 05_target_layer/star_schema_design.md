@@ -51,6 +51,7 @@ To support these themes, the warehouse uses a **star schema** with:
 | session_sk | Surrogate key |
 | master_session_id | Conformed session ID |
 | session_name | Name |
+| venue_sk |Surrogate Key|
 | conference_id | LV or STOCK |
 | master_speaker_id | Conformed speaker ID |
 | stage_name | Room / stage |
