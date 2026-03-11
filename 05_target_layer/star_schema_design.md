@@ -165,6 +165,7 @@ erDiagram
         int session_sk PK
         string master_session_id
         string session_name
+        int venue_sk
         int conference_id
         string master_speaker_id
         string stage_name
