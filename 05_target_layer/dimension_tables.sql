@@ -29,6 +29,7 @@ SELECT
     ROW_NUMBER() OVER (ORDER BY master_session_id) AS session_sk,
     master_session_id,
     session_name,
+    venue_sk,
     conference_id,
     master_speaker_id,
     stage_name,
@@ -64,7 +65,9 @@ SELECT
     venue_id,
     venue_name,
     venue_city,
-    venue_country
+    venue_country,
+    total_capacity,
+    deal_agreed
 INTO dbo.DimVenue
 FROM dbo.em_venues;
 
