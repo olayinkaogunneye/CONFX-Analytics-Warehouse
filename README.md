@@ -17,7 +17,7 @@ This repository contains:
 ---
 
 ## 🏗 Architecture Summary
-
+```
 ### Medallion Layers
 | Layer | Purpose |
 |-------|---------|
@@ -33,7 +33,7 @@ This repository contains:
 ### Target Layer (Star Schema)
 - **Dimensions**: Customer (SCD2), Session, Date, Venue, Speaker  
 - **Facts**: Ticket Sales, Attendance  
-
+```
 ---
 
 ## 📂 Repository Structure
