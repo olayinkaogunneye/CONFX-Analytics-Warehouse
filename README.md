@@ -17,7 +17,7 @@ This repository contains:
 ---
 
 ## 🏗 Architecture Summary
-```
+
 ### Medallion Layers
 | Layer | Purpose |
 |-------|---------|
@@ -33,11 +33,10 @@ This repository contains:
 ### Target Layer (Star Schema)
 - **Dimensions**: Customer (SCD2), Session, Date, Venue, Speaker  
 - **Facts**: Ticket Sales, Attendance  
-```
 ---
 
 ## 📂 Repository Structure
-
+```
 CONFX-Analytics-Warehouse/
 │
 ├── 01_source_data/                     # Raw CSVs / extracts
@@ -67,7 +66,7 @@ CONFX-Analytics-Warehouse/
 ├── data_dictionary.md
 └── notes_and_references.md
 
-``
+```
 
 ## ⭐ Key Features
 
